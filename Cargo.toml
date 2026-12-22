@@ -26,7 +26,7 @@ hyper = { version = "1.12.0", features = ["http1", "server"] }
 hyper-util = { version = "0.1.21", features = ["http1", "server-graceful", "service", "tokio"] }
 reqwest = { version = "0.13.5", default-features = false, features = ["json", "rustls", "http2", "query"] }
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 sha2 = "0.11.1"
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "signal", "time", "net", "sync"] }
 toml = "1.2.1"
